@@ -2,10 +2,16 @@ import org.testng.Assert;
 import org.testng.annotations.Test;
 
 public class TestCalc {
+    
     @Test
-    public void testAdd() {
-        int result = 2 + 3;
-        Assert.assertEquals(result, 5);
-        System.out.println("Test Passed: 2 + 3 = 5");
+    public void testAddition() {
+        Assert.assertEquals(Calculator.add(10, 5), 15);
+        System.out.println("✅ Addition Test Passed!");
+    }
+
+    @Test
+    public void testSubtraction() {
+        Assert.assertEquals(Calculator.subtract(10, 5), 5);
+        System.out.println("✅ Subtraction Test Passed!");
     }
 }
